@@ -4,7 +4,7 @@ Evidence from Mexico, Norway, and Poland, 1990–2022.
 
 ## Overview
 
-The IMF's *World Economic Outlook* (WEO) is one of the most widely referenced forecasts in global economics, but small open economies are structurally more exposed to the consequences of getting it wrong. This project tests three properties of a well-behaved forecast — bias, serial correlation, and efficiency — against WEO current-year and one-year-ahead GDP growth projections for three structurally different small open economies:
+The IMF's *World Economic Outlook* (WEO) is one of the most widely referenced forecasts in global economics, but small open economies are structurally more exposed to the consequences of getting it wrong. This project tests three properties of a well-behaved forecast, bias, serial correlation, and efficiency, against WEO current-year and one-year-ahead GDP growth projections for three structurally different small open economies:
 
 - **Mexico**: large developing economy, tightly linked to a dominant trading partner
 - **Norway**: resource-rich but import-dependent on capital and technology
