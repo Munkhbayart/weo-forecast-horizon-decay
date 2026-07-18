@@ -1,16 +1,6 @@
 # ------------------------------------------------------------
 # IMF WEO Forecast Accuracy for Small Open Economies
 # Mexico, Norway, Poland | 1990-2022
-#
-# Reproduces the regressions, tables, and figures in paper/paper.pdf.
-#
-# Data:
-#   - data/raw/WEOhistorical.xlsx        IMF WEO historical forecast database
-#   - data/raw/wb_gdp_constant_lcu.xls   World Bank GDP, constant LCU (NY.GDP.MKTP.KN)
-#
-# Both files are included in this repo so the script runs without any
-# network access. Set REDOWNLOAD_DATA <- TRUE below to instead pull fresh
-# copies from the IMF and World Bank.
 # ------------------------------------------------------------
 
 REDOWNLOAD_DATA <- FALSE
