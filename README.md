@@ -13,9 +13,9 @@ The IMF's *World Economic Outlook* (WEO) is one of the most widely referenced fo
 ## Key Findings
 
 - One-year-ahead forecasts are broadly **unbiased** for all three countries, and forecast errors show **no serial correlation** at either horizon.
-- Accuracy **deteriorates sharply at the two-year horizon** across the board — the two-year Mincer–Zarnowitz relationship is much weaker and more dispersed than the one-year relationship.
+- Accuracy **deteriorates sharply at the two-year horizon** across the board, the two-year Mincer–Zarnowitz relationship is much weaker and more dispersed than the one-year relationship.
 - **Mexico is the only case with an efficiency failure**: its one-year-ahead errors are significantly correlated with the IMF's own contemporaneous world growth forecast, meaning the IMF didn't fully use information it already had. Norway and Poland show no such pattern.
-- The specific way forecasts fail (bias vs. instability vs. inefficiency) differs by country — there isn't one uniform "small open economy" forecast problem.
+- The specific way forecasts fail (bias vs. instability vs. inefficiency) differs by country, there isn't one uniform "small open economy" forecast problem.
 
 ## Files
 
